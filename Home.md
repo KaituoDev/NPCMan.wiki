@@ -1,0 +1,3 @@
+# NPCMan wiki
+Welcome to the NPCMan wiki!
+We're still working on it...
